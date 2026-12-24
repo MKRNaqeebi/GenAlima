@@ -82,8 +82,8 @@ async def serve_index(request: Request):
     fix "not working"). The hashed assets under /assets are safe to cache.
     """
     return templates.TemplateResponse(
+        request,
         "index.html",
-        {"request": request},
         headers={"Cache-Control": "no-store, must-revalidate"},
     )
 
