@@ -1,8 +1,8 @@
 FROM python:3.11
 
-# install nodejs 18
+# install nodejs 22
 RUN apt-get update
-RUN curl -sL https://deb.nodesource.com/setup_20.x | bash -
+RUN curl -sL https://deb.nodesource.com/setup_22.x | bash -
 RUN apt-get install -y nodejs
 
 RUN mkdir /code
